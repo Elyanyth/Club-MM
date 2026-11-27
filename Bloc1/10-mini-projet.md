@@ -152,3 +152,7 @@ Bravo! Tu connais maintenant les briques de base de **tous** les langages de pro
 - [France-IOI](https://www.france-ioi.org/algo/chapters.php) : continue avec le **niveau 2** du parcours Python.
 - [Exercism, piste Python](https://exercism.org/tracks/python) : des exercices avec des commentaires sur ton code.
 - **Aide les autres :** explique une notion à quelqu'un qui bloque. Montre-lui comment utiliser le debugger plutôt que de lui donner la réponse.
+
+---
+
+Suite : [Bloc 2 — 01 — Les modules](../Bloc2/01-modules.md)
